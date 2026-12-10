@@ -1,0 +1,11 @@
+{
+  "version": "0.13.0",
+  "hw": "V2",
+  "url": "https://raw.githubusercontent.com/BassCloudGit/BASS_Calibrator/main/KALIBRATOR_HW2_SW0.13.0/BASS_Calibrator_HW2_SW0.13.0.bin",
+  "size": 1088496,
+  "sha256": "7d7e6bf3402cc2df9a951c7ddf1fe793a04d951b8f70413928156269866dadc0",
+  "sig": "2e86dc651a871fed7d6c00f2b8c415831456eb00322c4ce9d1d52f8606a24725ccf36a1d4e71a5ef66590b786a24f08f50ad47b5fc8067d769bf922f453b8135",
+  "date": "2026-12-10",
+  "notes_tr": "Çoklu kalibrasyonda sinyal kontrolü bütün sensörlere bakıyor ve hepsine uyan ortak ayarı öneriyor. Kart yazılımı artık bilgisayar programından güncellenebiliyor.",
+  "notes_en": "In multi-sensor calibration the signal check looks at all sensors and suggests a common setting for all. The board software can now be updated from the computer program."
+}
