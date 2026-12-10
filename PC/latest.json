@@ -1,0 +1,9 @@
+{
+  "version": "1.0.0",
+  "url": "https://github.com/BassCloudGit/BASS_Calibrator/releases/download/pc-1.0.0/BASS_Kalibrasyon_PC_1.0.0.zip",
+  "sha256": "c7a71c19c00ebfbab8ea69f368b5a891157aac150a4ae013003d5fcf5a1b6d69",
+  "size": 39437512,
+  "date": "2026-12-10",
+  "notes_tr": "İlk sürüm: çoklu kalibrasyon tablosu, kalibrasyon kayıtlarının bilgisayara kendiliğinden yazılması ve kendiliğinden güncelleme.",
+  "notes_en": "First release: multi-sensor calibration table, automatic calibration records on this computer and automatic updates."
+}
