@@ -1,9 +1,9 @@
 {
-  "version": "1.0.0",
-  "url": "https://github.com/BassCloudGit/BASS_Calibrator/releases/download/pc-1.0.0/BASS_Kalibrasyon_PC_1.0.0.zip",
-  "sha256": "6586b25bd43d32f327e70e87b2c689eea982923e24f6388cbd0b10fdd4e618f4",
-  "size": 39437380,
+  "version": "1.0.1",
+  "url": "https://github.com/BassCloudGit/BASS_Calibrator/releases/download/pc-1.0.1/BASS_Kalibrasyon_PC_1.0.1.zip",
+  "sha256": "9bf5878eadff6ffaad3f9c774ef86c7c3b1157c2140b2c0bb4f34a30d87f2d62",
+  "size": 39454441,
   "date": "2026-12-10",
-  "notes_tr": "İlk sürüm: çoklu kalibrasyon tablosu, kalibrasyon kayıtlarının bilgisayara kendiliğinden yazılması ve kendiliğinden güncelleme.",
-  "notes_en": "First release: multi-sensor calibration table, automatic calibration records on this computer and automatic updates."
+  "notes_tr": "Kartın yazılımı artık bu programdan güncellenebiliyor: yeni sürüm varsa üst satırda 'Kart güncellemesi' düğmesi çıkar.",
+  "notes_en": "The board software can now be updated from this program: when a new version exists, a 'Board update' button appears in the top bar."
 }
