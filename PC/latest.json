@@ -1,9 +1,9 @@
 {
-  "version": "1.0.1",
-  "url": "https://github.com/BassCloudGit/BASS_Calibrator/releases/download/pc-1.0.1/BASS_Kalibrasyon_PC_1.0.1.zip",
-  "sha256": "9bf5878eadff6ffaad3f9c774ef86c7c3b1157c2140b2c0bb4f34a30d87f2d62",
-  "size": 39454441,
-  "date": "2026-12-10",
-  "notes_tr": "Kartın yazılımı artık bu programdan güncellenebiliyor: yeni sürüm varsa üst satırda 'Kart güncellemesi' düğmesi çıkar.",
-  "notes_en": "The board software can now be updated from this program: when a new version exists, a 'Board update' button appears in the top bar."
+  "version": "1.1.0",
+  "url": "https://github.com/BassCloudGit/BASS_Calibrator/releases/download/pc-1.1.0/BASS_Instruments_PC_1.1.0.zip",
+  "sha256": "b2f8b07ad4dcadb473645edeec5858a7df899cdb4311e734a7a35b131ce48dce",
+  "size": 39461739,
+  "date": "2026-12-11",
+  "notes_tr": "Program artık BASS Instruments: açılışta 'Uygulamalar' ana ekranı, ilk modül Kalibrasyon Kartı. Yeni araçlar ileride buraya eklenecek.",
+  "notes_en": "The program is now BASS Instruments: an 'Applications' home screen at start, the first module is the Calibration Board. New tools will be added here."
 }
