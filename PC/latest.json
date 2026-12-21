@@ -1,9 +1,9 @@
 {
-  "version": "1.1.0",
-  "url": "https://github.com/BassCloudGit/BASS_Calibrator/releases/download/pc-1.1.0/BASS_Instruments_PC_1.1.0.zip",
-  "sha256": "b2f8b07ad4dcadb473645edeec5858a7df899cdb4311e734a7a35b131ce48dce",
-  "size": 39461739,
-  "date": "2026-12-11",
-  "notes_tr": "Program artık BASS Instruments: açılışta 'Uygulamalar' ana ekranı, ilk modül Kalibrasyon Kartı. Yeni araçlar ileride buraya eklenecek.",
-  "notes_en": "The program is now BASS Instruments: an 'Applications' home screen at start, the first module is the Calibration Board. New tools will be added here."
+  "version": "1.1.2",
+  "url": "https://github.com/BassCloudGit/BASS_Calibrator/releases/download/pc-1.1.2/BASS_Instruments_PC_1.1.2.zip",
+  "sha256": "683532aef1e25ded65770981984e7b95b098a62837b4e9f913b625dd18e6bc3e",
+  "size": 44092415,
+  "date": "2026-12-21",
+  "notes_tr": "Modbus hat testi; cihaz bilgileri ve ayarları; adres/hız değişince otomatik yeniden bağlanma; kalibrasyonda 'sinyal zayıf' önerisi artık zorunlu değil, Bitir ile devam edilebilir; bağlantı kararlılığı düzeltmeleri.",
+  "notes_en": "Modbus line test; device info and settings; automatic reconnect after address/baud change; the weak-signal suggestion during calibration is now optional, Finish always continues; connection stability fixes."
 }
