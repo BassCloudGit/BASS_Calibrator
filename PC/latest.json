@@ -1,9 +1,9 @@
 {
-  "version": "1.1.2",
-  "url": "https://github.com/BassCloudGit/BASS_Calibrator/releases/download/pc-1.1.2/BASS_Instruments_PC_1.1.2.zip",
-  "sha256": "683532aef1e25ded65770981984e7b95b098a62837b4e9f913b625dd18e6bc3e",
-  "size": 44092415,
-  "date": "2026-12-21",
-  "notes_tr": "Modbus hat testi; cihaz bilgileri ve ayarları; adres/hız değişince otomatik yeniden bağlanma; kalibrasyonda 'sinyal zayıf' önerisi artık zorunlu değil, Bitir ile devam edilebilir; bağlantı kararlılığı düzeltmeleri.",
-  "notes_en": "Modbus line test; device info and settings; automatic reconnect after address/baud change; the weak-signal suggestion during calibration is now optional, Finish always continues; connection stability fixes."
+  "version": "1.1.3",
+  "url": "https://github.com/BassCloudGit/BASS_Calibrator/releases/download/pc-1.1.3/BASS_Instruments_PC_1.1.3.zip",
+  "sha256": "4bc2b84e98a4ad74490dba334c439c90b575074daf9fc272f551b3bb5c8863ca",
+  "size": 44121310,
+  "date": "2026-12-22",
+  "notes_tr": "Çoklu (toplu) Modbus kalibrasyonu: tarama listesinde cihazları seçip birlikte kalibre edin. Seri numarası veremeyen bilgisayarda kalibrasyon artık durmaz, cihaz numarasız kaydedilir.",
+  "notes_en": "Batch Modbus calibration: select several devices in the scan list and calibrate them together. Calibration no longer stops on a computer that cannot issue serial numbers; the device is saved without a number."
 }
