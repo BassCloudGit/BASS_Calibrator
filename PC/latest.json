@@ -1,9 +1,9 @@
 {
-  "version": "1.1.7",
-  "url": "https://github.com/BassCloudGit/BASS_Calibrator/releases/download/pc-1.1.7/BASS_Instruments_PC_1.1.7.zip",
-  "sha256": "1cdf56cbd68e53b7720e792a509b91f6376b6a155c4415605315ac611d2a4d61",
-  "size": 44265044,
+  "version": "1.1.8",
+  "url": "https://github.com/BassCloudGit/BASS_Calibrator/releases/download/pc-1.1.8/BASS_Instruments_PC_1.1.8.zip",
+  "sha256": "f47793a0606260cb89698d30785e356f4daf904bc30aa9697e2ddb1093cf7e9e",
+  "size": 44272546,
   "date": "2026-12-24",
-  "notes_tr": "Gaz analizörü: çıkış kalibrasyonu artık menü seçeneği ve adım adım ilerliyor (Başlat, 4 mA, 20 mA, Hesapla ve kaydet, Kalibrasyon tamamlandı); kaydedince cihazın çıkışı ölçüme döner. Sensörün ölçüm sınırı, çözünürlüğü, ortalama ve en düşük / en yüksek ölçüm gösterilir. Değişiklikleri geri alma düğmesi artık sabit bir simge (gaz analizöründe seri numarasının yanında). Ana ekranda modül adı \"Kalibrasyon\".",
-  "notes_en": "Gas analyzer: output calibration is now a menu item with a step-by-step flow (Start, 4 mA, 20 mA, Calculate and save, Calibration completed); after saving the device output returns to measurement. The sensor measuring limit, resolution, average and lowest / highest reading are shown. The undo button is now a fixed icon (next to the serial number on the gas analyzer screen). The module on the home screen is named \"Calibration\"."
+  "notes_tr": "Yenilikler madde madde gösterilir: güncelleme penceresinde ve her güncellemeden sonra bir kez.\nProgram sürümü ana ekranda yazar; tıklayınca sürüm notları açılır ve güncellemeler denetlenebilir.",
+  "notes_en": "What is new is shown as a clear list: in the update window and once after each update.\nThe program version is shown on the home screen; click it to see the notes and to check for updates."
 }
