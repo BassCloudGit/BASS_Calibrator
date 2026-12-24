@@ -1,9 +1,9 @@
 {
-  "version": "1.1.5",
-  "url": "https://github.com/BassCloudGit/BASS_Calibrator/releases/download/pc-1.1.5/BASS_Instruments_PC_1.1.5.zip",
-  "sha256": "a8fcf0fd0c31b295804a8328f76a6c00837f3f77b7307452495b278e97f35f49",
-  "size": 44250652,
+  "version": "1.1.6",
+  "url": "https://github.com/BassCloudGit/BASS_Calibrator/releases/download/pc-1.1.6/BASS_Instruments_PC_1.1.6.zip",
+  "sha256": "4f9bfabd9636f881f6b07788ca92f32bf3553f9695bfb2bf185113e2bae2568e",
+  "size": 44252216,
   "date": "2026-12-24",
-  "notes_tr": "Gaz analizörü desteği: \"Kart olmadan bağlan\" cihaz listesinde gaz analizörü adıyla görünür; seçilince kendi ekranı açılır (akım ve gerilim çıkışı kalibrasyonu, analog aralık, Modbus ayarları, ekran dili). Ayar değişiklikleri geri alınabilir: son değişiklik adım adım ya da hepsi birden cihazın bağlandığı andaki hâline döndürülür (kalibrasyon kartı, LCD MPS ve gaz analizörü). Cihaz listesinde \"Bütün hızlarda tara\". Cihaz ekranlarında geri düğmesi daha belirgin. Bluetooth kurulum: telefondan güncelleme kapatılınca ayrılan yer yazılıma geri verilir.",
-  "notes_en": "Gas analyzer support: in \"Connect without a board\" the gas analyzer appears by name in the device list and opens its own screen (current and voltage output calibration, analog range, Modbus settings, display language). Setting changes can be undone step by step or all at once back to the state the device had when it was connected (calibration board, LCD MPS and gas analyzer). \"Scan all speeds\" in the device list. More visible back button on device screens. Bluetooth setup: when phone update is turned off, the reserved space is given back to the firmware."
+  "notes_tr": "Güncelleme: düğme artık \"Güncelle ve yeniden başlat\". Güncelleme sürerken program kapanmadan önce ne olacağı yazılır ve ekranda \"güncelleniyor\" penceresi durur; program kapandı sanılıp yeniden açılmaya çalışılmasın. (Pencere için kurulum dosyasının bir kez çalıştırılması gerekir.)",
+  "notes_en": "Update: the button now reads \"Update and restart\". While updating, the program says what will happen before it closes and an \"updating\" window stays on screen, so it does not look like the program has quit. (The window requires running the setup file once.)"
 }
