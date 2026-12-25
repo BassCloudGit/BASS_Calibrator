@@ -1,9 +1,9 @@
 {
-  "version": "1.1.8",
-  "url": "https://github.com/BassCloudGit/BASS_Calibrator/releases/download/pc-1.1.8/BASS_Instruments_PC_1.1.8.zip",
-  "sha256": "f47793a0606260cb89698d30785e356f4daf904bc30aa9697e2ddb1093cf7e9e",
-  "size": 44272546,
-  "date": "2026-12-24",
-  "notes_tr": "Yenilikler madde madde gösterilir: güncelleme penceresinde ve her güncellemeden sonra bir kez.\nProgram sürümü ana ekranda yazar; tıklayınca sürüm notları açılır ve güncellemeler denetlenebilir.",
-  "notes_en": "What is new is shown as a clear list: in the update window and once after each update.\nThe program version is shown on the home screen; click it to see the notes and to check for updates."
+  "version": "1.1.9",
+  "url": "https://github.com/BassCloudGit/BASS_Calibrator/releases/download/pc-1.1.9/BASS_Instruments_PC_1.1.9.zip",
+  "sha256": "b08edb3b6f522b51db919dcd420bd8132c83162d0d33fc87b30d410e9495b380",
+  "size": 44273496,
+  "date": "2026-12-25",
+  "notes_tr": "Geri alma: listeden hangi değişikliğin geri alınacağı seçilebilir, yalnız sonuncusu değil.",
+  "notes_en": "Undo: you can choose which change to take back from the list, not only the last one."
 }
