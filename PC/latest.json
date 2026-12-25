@@ -1,9 +1,9 @@
 {
-  "version": "1.1.9",
-  "url": "https://github.com/BassCloudGit/BASS_Calibrator/releases/download/pc-1.1.9/BASS_Instruments_PC_1.1.9.zip",
-  "sha256": "b08edb3b6f522b51db919dcd420bd8132c83162d0d33fc87b30d410e9495b380",
-  "size": 44273496,
+  "version": "1.1.10",
+  "url": "https://github.com/BassCloudGit/BASS_Calibrator/releases/download/pc-1.1.10/BASS_Instruments_PC_1.1.10.zip",
+  "sha256": "cacf3a7164abfc6b9a5a5c358cd172f6a10a49fb6da6255abe0d3b8af352ad58",
+  "size": 44323627,
   "date": "2026-12-25",
-  "notes_tr": "Geri alma: listeden hangi değişikliğin geri alınacağı seçilebilir, yalnız sonuncusu değil.",
-  "notes_en": "Undo: you can choose which change to take back from the list, not only the last one."
+  "notes_tr": "Daha hızlı güncelleme: paket program açıkken arka planda hazırlanır; \"Güncelle ve yeniden başlat\" neredeyse anında geçer.\n\"Sonra\" derseniz program bir sonraki açılışta kendiliğinden yeni sürümle açılır.\nGaz analizörü: geri alınan ayar ekrandaki kutusunda da güncellenir.",
+  "notes_en": "Faster update: the package is prepared in the background while the program is open, so \"Update and restart\" switches almost at once.\nIf you choose \"Later\", the program opens with the new version by itself the next time you start it.\nGas analyzer: a setting that was undone is also updated in its box on the screen."
 }
