@@ -1,12 +1,21 @@
 {
-  "version": "1.1.13",
-  "url": "https://github.com/BassCloudGit/BASS_Calibrator/releases/download/pc-1.1.13/BASS_Instruments_PC_1.1.13.zip",
-  "sha256": "642e957758861561de39db5a7f0767180b22c979bad9b7bcb3423231885f8b01",
-  "size": 44345534,
+  "version": "1.1.14",
+  "url": "https://github.com/BassCloudGit/BASS_Calibrator/releases/download/pc-1.1.14/BASS_Instruments_PC_1.1.14.zip",
+  "sha256": "1caa7eea7fafc4ec9c0848719bc9b423f4e0c7ebede6b38dcd34dfc69f515715",
+  "size": 44346043,
   "date": "2026-12-25",
-  "notes_tr": "LCD MPS kalibrasyonu: referans bir noktaya ulaşamıyorsa (örneğin -1 bar) \"Uygulanan değerleri düzenle\" ile gerçekte uyguladığınız değeri yazın; program alt ve üst limite göre aralıktaki yerini kendisi hesaplar.\nKlasik 3 nokta akışı değişmedi: seçenek siz açana kadar kapalıdır, \"Standart noktalara dön\" ile geri alınır.",
-  "notes_en": "LCD MPS calibration: when the reference cannot reach a point (for example -1 bar), press \"Edit applied values\" and enter the value you actually apply; the program places it in the range from the lower and upper limits.\nThe classic 3-point flow is unchanged: the option stays closed until you open it, and \"Back to standard points\" undoes it.",
+  "notes_tr": "Düzeltildi: alt ve üst limite (örneğin -1 bar) ve elle girilen sıcaklık katsayılarına artık eksi değer yazılabiliyor.",
+  "notes_en": "Fixed: negative values can now be typed for the lower and upper limit (for example -1 bar) and for the manual temperature coefficients.",
   "history": [
+    {
+      "version": "1.1.14",
+      "tr": [
+        "Düzeltildi: alt ve üst limite (örneğin -1 bar) ve elle girilen sıcaklık katsayılarına artık eksi değer yazılabiliyor."
+      ],
+      "en": [
+        "Fixed: negative values can now be typed for the lower and upper limit (for example -1 bar) and for the manual temperature coefficients."
+      ]
+    },
     {
       "version": "1.1.13",
       "tr": [
