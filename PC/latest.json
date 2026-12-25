@@ -1,12 +1,21 @@
 {
-  "version": "1.1.11",
-  "url": "https://github.com/BassCloudGit/BASS_Calibrator/releases/download/pc-1.1.11/BASS_Instruments_PC_1.1.11.zip",
-  "sha256": "bb7a1f401a1ece7ec0a85f8e1fa93326d7c0455711581dc6cc1c6bb2b4b32844",
-  "size": 44328717,
+  "version": "1.1.12",
+  "url": "https://github.com/BassCloudGit/BASS_Calibrator/releases/download/pc-1.1.12/BASS_Instruments_PC_1.1.12.zip",
+  "sha256": "37ed3a00f3e0e22602e2a4b781b4ff89383276ea5cda18f86bae36c70327add8",
+  "size": 44332058,
   "date": "2026-12-25",
-  "notes_tr": "Yenilikler: birkaç sürüm atlanarak güncellendiğinde aradaki her sürümün notları sürüm sürüm gösterilir.",
-  "notes_en": "What is new: when several versions are skipped, the notes of every skipped version are shown, version by version.",
+  "notes_tr": "Boşluksuz güncelleme: yeni sürüm eski pencere açıkken başlatılır ve çizildiği anda onun yerini alır.",
+  "notes_en": "Update without a gap: the new version starts while the old window is still open and takes its place the moment it is drawn.",
   "history": [
+    {
+      "version": "1.1.12",
+      "tr": [
+        "Boşluksuz güncelleme: yeni sürüm eski pencere açıkken başlatılır ve çizildiği anda onun yerini alır."
+      ],
+      "en": [
+        "Update without a gap: the new version starts while the old window is still open and takes its place the moment it is drawn."
+      ]
+    },
     {
       "version": "1.1.11",
       "tr": [
