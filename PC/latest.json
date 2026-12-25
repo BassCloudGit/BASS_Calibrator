@@ -1,12 +1,23 @@
 {
-  "version": "1.1.12",
-  "url": "https://github.com/BassCloudGit/BASS_Calibrator/releases/download/pc-1.1.12/BASS_Instruments_PC_1.1.12.zip",
-  "sha256": "37ed3a00f3e0e22602e2a4b781b4ff89383276ea5cda18f86bae36c70327add8",
-  "size": 44332058,
+  "version": "1.1.13",
+  "url": "https://github.com/BassCloudGit/BASS_Calibrator/releases/download/pc-1.1.13/BASS_Instruments_PC_1.1.13.zip",
+  "sha256": "642e957758861561de39db5a7f0767180b22c979bad9b7bcb3423231885f8b01",
+  "size": 44345534,
   "date": "2026-12-25",
-  "notes_tr": "Boşluksuz güncelleme: yeni sürüm eski pencere açıkken başlatılır ve çizildiği anda onun yerini alır.",
-  "notes_en": "Update without a gap: the new version starts while the old window is still open and takes its place the moment it is drawn.",
+  "notes_tr": "LCD MPS kalibrasyonu: referans bir noktaya ulaşamıyorsa (örneğin -1 bar) \"Uygulanan değerleri düzenle\" ile gerçekte uyguladığınız değeri yazın; program alt ve üst limite göre aralıktaki yerini kendisi hesaplar.\nKlasik 3 nokta akışı değişmedi: seçenek siz açana kadar kapalıdır, \"Standart noktalara dön\" ile geri alınır.",
+  "notes_en": "LCD MPS calibration: when the reference cannot reach a point (for example -1 bar), press \"Edit applied values\" and enter the value you actually apply; the program places it in the range from the lower and upper limits.\nThe classic 3-point flow is unchanged: the option stays closed until you open it, and \"Back to standard points\" undoes it.",
   "history": [
+    {
+      "version": "1.1.13",
+      "tr": [
+        "LCD MPS kalibrasyonu: referans bir noktaya ulaşamıyorsa (örneğin -1 bar) \"Uygulanan değerleri düzenle\" ile gerçekte uyguladığınız değeri yazın; program alt ve üst limite göre aralıktaki yerini kendisi hesaplar.",
+        "Klasik 3 nokta akışı değişmedi: seçenek siz açana kadar kapalıdır, \"Standart noktalara dön\" ile geri alınır."
+      ],
+      "en": [
+        "LCD MPS calibration: when the reference cannot reach a point (for example -1 bar), press \"Edit applied values\" and enter the value you actually apply; the program places it in the range from the lower and upper limits.",
+        "The classic 3-point flow is unchanged: the option stays closed until you open it, and \"Back to standard points\" undoes it."
+      ]
+    },
     {
       "version": "1.1.12",
       "tr": [
