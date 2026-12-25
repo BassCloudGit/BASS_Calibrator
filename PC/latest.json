@@ -1,9 +1,92 @@
 {
-  "version": "1.1.10",
-  "url": "https://github.com/BassCloudGit/BASS_Calibrator/releases/download/pc-1.1.10/BASS_Instruments_PC_1.1.10.zip",
-  "sha256": "cacf3a7164abfc6b9a5a5c358cd172f6a10a49fb6da6255abe0d3b8af352ad58",
-  "size": 44323627,
+  "version": "1.1.11",
+  "url": "https://github.com/BassCloudGit/BASS_Calibrator/releases/download/pc-1.1.11/BASS_Instruments_PC_1.1.11.zip",
+  "sha256": "bb7a1f401a1ece7ec0a85f8e1fa93326d7c0455711581dc6cc1c6bb2b4b32844",
+  "size": 44328717,
   "date": "2026-12-25",
-  "notes_tr": "Daha hızlı güncelleme: paket program açıkken arka planda hazırlanır; \"Güncelle ve yeniden başlat\" neredeyse anında geçer.\n\"Sonra\" derseniz program bir sonraki açılışta kendiliğinden yeni sürümle açılır.\nGaz analizörü: geri alınan ayar ekrandaki kutusunda da güncellenir.",
-  "notes_en": "Faster update: the package is prepared in the background while the program is open, so \"Update and restart\" switches almost at once.\nIf you choose \"Later\", the program opens with the new version by itself the next time you start it.\nGas analyzer: a setting that was undone is also updated in its box on the screen."
+  "notes_tr": "Yenilikler: birkaç sürüm atlanarak güncellendiğinde aradaki her sürümün notları sürüm sürüm gösterilir.",
+  "notes_en": "What is new: when several versions are skipped, the notes of every skipped version are shown, version by version.",
+  "history": [
+    {
+      "version": "1.1.11",
+      "tr": [
+        "Yenilikler: birkaç sürüm atlanarak güncellendiğinde aradaki her sürümün notları sürüm sürüm gösterilir."
+      ],
+      "en": [
+        "What is new: when several versions are skipped, the notes of every skipped version are shown, version by version."
+      ]
+    },
+    {
+      "version": "1.1.10",
+      "tr": [
+        "Daha hızlı güncelleme: paket program açıkken arka planda hazırlanır; \"Güncelle ve yeniden başlat\" neredeyse anında geçer.",
+        "\"Sonra\" derseniz program bir sonraki açılışta kendiliğinden yeni sürümle açılır.",
+        "Gaz analizörü: geri alınan ayar ekrandaki kutusunda da güncellenir."
+      ],
+      "en": [
+        "Faster update: the package is prepared in the background while the program is open, so \"Update and restart\" switches almost at once.",
+        "If you choose \"Later\", the program opens with the new version by itself the next time you start it.",
+        "Gas analyzer: a setting that was undone is also updated in its box on the screen."
+      ]
+    },
+    {
+      "version": "1.1.9",
+      "tr": [
+        "Geri alma: listeden hangi değişikliğin geri alınacağı seçilebilir, yalnız sonuncusu değil."
+      ],
+      "en": [
+        "Undo: you can choose which change to take back from the list, not only the last one."
+      ]
+    },
+    {
+      "version": "1.1.8",
+      "tr": [
+        "Yenilikler madde madde gösterilir: güncelleme penceresinde ve her güncellemeden sonra bir kez.",
+        "Program sürümü ana ekranda yazar; tıklayınca sürüm notları açılır ve güncellemeler denetlenebilir."
+      ],
+      "en": [
+        "What is new is shown as a clear list: in the update window and once after each update.",
+        "The program version is shown on the home screen; click it to see the notes and to check for updates."
+      ]
+    },
+    {
+      "version": "1.1.7",
+      "tr": [
+        "Gaz analizörü: çıkış kalibrasyonu menü seçeneği oldu ve adım adım ilerliyor; kaydedince çıkış ölçüme döner.",
+        "Gaz analizörü: sensörün ölçüm sınırı, çözünürlüğü, ortalama ve en düşük / en yüksek ölçüm gösterilir.",
+        "Geri alma düğmesi sabit bir simge; tıklayınca yapılan değişiklikler açılır.",
+        "Ana ekranda modül adı \"Kalibrasyon\"."
+      ],
+      "en": [
+        "Gas analyzer: output calibration is a menu item with a step-by-step flow; after saving, the output returns to measurement.",
+        "Gas analyzer: sensor measuring limit, resolution, average and lowest / highest reading are shown.",
+        "The undo button is a fixed icon; click it to see the changes.",
+        "The module on the home screen is named \"Calibration\"."
+      ]
+    },
+    {
+      "version": "1.1.6",
+      "tr": [
+        "Güncelleme düğmesi \"Güncelle ve yeniden başlat\"; güncelleme sürerken ekranda \"güncelleniyor\" penceresi durur."
+      ],
+      "en": [
+        "Update button reads \"Update and restart\"; an \"updating\" window stays on screen while the update is applied."
+      ]
+    },
+    {
+      "version": "1.1.5",
+      "tr": [
+        "Gaz analizörü desteği: cihaz listesinde adıyla görünür, kendi ekranı açılır.",
+        "Ayar değişiklikleri adım adım ya da hepsi birden geri alınabilir.",
+        "Cihaz listesinde \"Bütün hızlarda tara\".",
+        "Bluetooth kurulum: telefondan güncelleme kapatılınca ayrılan yer yazılıma geri verilir."
+      ],
+      "en": [
+        "Gas analyzer support: it appears by name in the device list and opens its own screen.",
+        "Setting changes can be undone step by step or all at once.",
+        "\"Scan all speeds\" in the device list.",
+        "Bluetooth setup: turning phone update off gives the reserved space back to the firmware."
+      ]
+    }
+  ]
 }
