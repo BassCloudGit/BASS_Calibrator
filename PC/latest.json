@@ -1,12 +1,21 @@
 {
-  "version": "1.1.17",
-  "url": "https://github.com/BassCloudGit/BASS_Calibrator/releases/download/pc-1.1.17/BASS_Instruments_PC_1.1.17.zip",
-  "sha256": "2be2753cf553796f343b5a40d5b498b2dbcac3080a7c92960cd0f2a0e73eba85",
-  "size": 44445710,
+  "version": "1.1.18",
+  "url": "https://github.com/BassCloudGit/BASS_Calibrator/releases/download/pc-1.1.18/BASS_Instruments_PC_1.1.18.zip",
+  "sha256": "6d6ac2a754a996e011d2aabf7092a2c0d7a69d795611ec3d8fe2218876788473",
+  "size": 44445985,
   "date": "2026-12-29",
-  "notes_tr": "LCD MPS Modbus sürüm güncelle: bir kartın birden fazla önceki sürümü yedekliyse \"Önceki sürüme döndür\" hangisine dönüleceğini seçtirir; her yedeğin sürümü ve tarihi gösterilir.",
-  "notes_en": "LCD MPS Modbus firmware update: when a board has more than one earlier version saved, \"Restore previous\" lets you choose which one; the version and the date of each backup are shown.",
+  "notes_tr": "LCD MPS Modbus sürüm güncelle: kart listesinin son sütununun adı artık \"Deneme\" (o kart için güncelle düğmesine kaç kez basıldığı).",
+  "notes_en": "LCD MPS Modbus firmware update: the last column of the board list is now called \"Tries\" (how many times the update button was pressed for that board).",
   "history": [
+    {
+      "version": "1.1.18",
+      "tr": [
+        "LCD MPS Modbus sürüm güncelle: kart listesinin son sütununun adı artık \"Deneme\" (o kart için güncelle düğmesine kaç kez basıldığı)."
+      ],
+      "en": [
+        "LCD MPS Modbus firmware update: the last column of the board list is now called \"Tries\" (how many times the update button was pressed for that board)."
+      ]
+    },
     {
       "version": "1.1.17",
       "tr": [
@@ -122,15 +131,6 @@
         "Gas analyzer: sensor measuring limit, resolution, average and lowest / highest reading are shown.",
         "The undo button is a fixed icon; click it to see the changes.",
         "The module on the home screen is named \"Calibration\"."
-      ]
-    },
-    {
-      "version": "1.1.6",
-      "tr": [
-        "Güncelleme düğmesi \"Güncelle ve yeniden başlat\"; güncelleme sürerken ekranda \"güncelleniyor\" penceresi durur."
-      ],
-      "en": [
-        "Update button reads \"Update and restart\"; an \"updating\" window stays on screen while the update is applied."
       ]
     }
   ]
