@@ -1,12 +1,21 @@
 {
-  "version": "1.1.16",
-  "url": "https://github.com/BassCloudGit/BASS_Calibrator/releases/download/pc-1.1.16/BASS_Instruments_PC_1.1.16.zip",
-  "sha256": "440b921ed15442d38a65f810aefef42c20fc51bd525cbf29bbe45c7b64638eca",
-  "size": 44441129,
+  "version": "1.1.17",
+  "url": "https://github.com/BassCloudGit/BASS_Calibrator/releases/download/pc-1.1.17/BASS_Instruments_PC_1.1.17.zip",
+  "sha256": "2be2753cf553796f343b5a40d5b498b2dbcac3080a7c92960cd0f2a0e73eba85",
+  "size": 44445710,
   "date": "2026-12-29",
-  "notes_tr": "LCD MPS Modbus sürüm güncelle: listede her kartın yanında \"Önceki sürüme döndür\" düğmesi var; güncellemeden önce yedeklenen yazılımı geri yükler. Yalnız seçilen kart programlayıcıya takılıysa yazar; ayarlar değişmez.",
-  "notes_en": "LCD MPS Modbus firmware update: each board in the list now has a \"Restore previous\" button that writes back the firmware saved before the update. It only writes when the selected board is the one on the programmer; settings are not changed.",
+  "notes_tr": "LCD MPS Modbus sürüm güncelle: bir kartın birden fazla önceki sürümü yedekliyse \"Önceki sürüme döndür\" hangisine dönüleceğini seçtirir; her yedeğin sürümü ve tarihi gösterilir.",
+  "notes_en": "LCD MPS Modbus firmware update: when a board has more than one earlier version saved, \"Restore previous\" lets you choose which one; the version and the date of each backup are shown.",
   "history": [
+    {
+      "version": "1.1.17",
+      "tr": [
+        "LCD MPS Modbus sürüm güncelle: bir kartın birden fazla önceki sürümü yedekliyse \"Önceki sürüme döndür\" hangisine dönüleceğini seçtirir; her yedeğin sürümü ve tarihi gösterilir."
+      ],
+      "en": [
+        "LCD MPS Modbus firmware update: when a board has more than one earlier version saved, \"Restore previous\" lets you choose which one; the version and the date of each backup are shown."
+      ]
+    },
     {
       "version": "1.1.16",
       "tr": [
@@ -122,21 +131,6 @@
       ],
       "en": [
         "Update button reads \"Update and restart\"; an \"updating\" window stays on screen while the update is applied."
-      ]
-    },
-    {
-      "version": "1.1.5",
-      "tr": [
-        "Gaz analizörü desteği: cihaz listesinde adıyla görünür, kendi ekranı açılır.",
-        "Ayar değişiklikleri adım adım ya da hepsi birden geri alınabilir.",
-        "Cihaz listesinde \"Bütün hızlarda tara\".",
-        "Bluetooth kurulum: telefondan güncelleme kapatılınca ayrılan yer yazılıma geri verilir."
-      ],
-      "en": [
-        "Gas analyzer support: it appears by name in the device list and opens its own screen.",
-        "Setting changes can be undone step by step or all at once.",
-        "\"Scan all speeds\" in the device list.",
-        "Bluetooth setup: turning phone update off gives the reserved space back to the firmware."
       ]
     }
   ]
