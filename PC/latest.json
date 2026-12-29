@@ -1,12 +1,25 @@
 {
-  "version": "1.1.14",
-  "url": "https://github.com/BassCloudGit/BASS_Calibrator/releases/download/pc-1.1.14/BASS_Instruments_PC_1.1.14.zip",
-  "sha256": "1caa7eea7fafc4ec9c0848719bc9b423f4e0c7ebede6b38dcd34dfc69f515715",
-  "size": 44346043,
-  "date": "2026-12-25",
-  "notes_tr": "Düzeltildi: alt ve üst limite (örneğin -1 bar) ve elle girilen sıcaklık katsayılarına artık eksi değer yazılabiliyor.",
-  "notes_en": "Fixed: negative values can now be typed for the lower and upper limit (for example -1 bar) and for the manual temperature coefficients.",
+  "version": "1.1.15",
+  "url": "https://github.com/BassCloudGit/BASS_Calibrator/releases/download/pc-1.1.15/BASS_Instruments_PC_1.1.15.zip",
+  "sha256": "8d4b9374470db06af95c78abfd66c9c6491a507b70688830c98035ad228b2a4f",
+  "size": 44432186,
+  "date": "2026-12-29",
+  "notes_tr": "Yeni: \"LCD MPS Modbus sürüm güncelle\". ST-Link programlayıcıyı karta takıp düğmeye basın: kart tanınır, yedeği alınır ve 1.0 sürümünden 1.1 sürümüne güncellenir; kalibrasyon, limitler ve Modbus adresi korunur.\nHer kart kimliği ve adresiyle listede tutulur; ikinci kez takılan kart için aynı kart olduğu bildirilir.\nBilgisayarda STM32CubeProgrammer kurulu olmalıdır.",
+  "notes_en": "New: \"LCD MPS Modbus firmware update\". Plug an ST-Link into the board and press the button: the board is identified, backed up and updated from 1.0 to 1.1 while calibration, limits and the Modbus address are kept.\nEvery board is kept in a list with its ID and address; a board plugged in a second time is reported as the same board.\nNeeds STM32CubeProgrammer installed on the computer.",
   "history": [
+    {
+      "version": "1.1.15",
+      "tr": [
+        "Yeni: \"LCD MPS Modbus sürüm güncelle\". ST-Link programlayıcıyı karta takıp düğmeye basın: kart tanınır, yedeği alınır ve 1.0 sürümünden 1.1 sürümüne güncellenir; kalibrasyon, limitler ve Modbus adresi korunur.",
+        "Her kart kimliği ve adresiyle listede tutulur; ikinci kez takılan kart için aynı kart olduğu bildirilir.",
+        "Bilgisayarda STM32CubeProgrammer kurulu olmalıdır."
+      ],
+      "en": [
+        "New: \"LCD MPS Modbus firmware update\". Plug an ST-Link into the board and press the button: the board is identified, backed up and updated from 1.0 to 1.1 while calibration, limits and the Modbus address are kept.",
+        "Every board is kept in a list with its ID and address; a board plugged in a second time is reported as the same board.",
+        "Needs STM32CubeProgrammer installed on the computer."
+      ]
+    },
     {
       "version": "1.1.14",
       "tr": [
