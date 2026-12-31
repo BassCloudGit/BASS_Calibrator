@@ -1,12 +1,21 @@
 {
-  "version": "1.1.18",
-  "url": "https://github.com/BassCloudGit/BASS_Calibrator/releases/download/pc-1.1.18/BASS_Instruments_PC_1.1.18.zip",
-  "sha256": "6d6ac2a754a996e011d2aabf7092a2c0d7a69d795611ec3d8fe2218876788473",
-  "size": 44445985,
-  "date": "2026-12-29",
-  "notes_tr": "LCD MPS Modbus sürüm güncelle: kart listesinin son sütununun adı artık \"Deneme\" (o kart için güncelle düğmesine kaç kez basıldığı).",
-  "notes_en": "LCD MPS Modbus firmware update: the last column of the board list is now called \"Tries\" (how many times the update button was pressed for that board).",
+  "version": "1.1.19",
+  "url": "https://github.com/BassCloudGit/BASS_Calibrator/releases/download/pc-1.1.19/BASS_Instruments_PC_1.1.19.zip",
+  "sha256": "6f27e47559294ca2be8aee71a234445770f3327c2ad7e899b064074eab88be6d",
+  "size": 49433855,
+  "date": "2026-12-31",
+  "notes_tr": "Yeni: \"Mobil ekran kılavuzu\". Bir cihazın BASS mobil uygulamasında nasıl gösterileceğini bütün işlemciler (ESP32, STM32, NSING) için anlatır: bütün kutuların ve ayarların resimleri, zorunlu alanlar ve örnek kodlar. PDF olarak kaydedilebilir.",
+  "notes_en": "New: \"Mobile screen guide\". How to show a device on the BASS mobile app, for every processor (ESP32, STM32, NSING): pictures of all boxes and settings, required fields and sample code. Can be saved as PDF. The guide is in Turkish.",
   "history": [
+    {
+      "version": "1.1.19",
+      "tr": [
+        "Yeni: \"Mobil ekran kılavuzu\". Bir cihazın BASS mobil uygulamasında nasıl gösterileceğini bütün işlemciler (ESP32, STM32, NSING) için anlatır: bütün kutuların ve ayarların resimleri, zorunlu alanlar ve örnek kodlar. PDF olarak kaydedilebilir."
+      ],
+      "en": [
+        "New: \"Mobile screen guide\". How to show a device on the BASS mobile app, for every processor (ESP32, STM32, NSING): pictures of all boxes and settings, required fields and sample code. Can be saved as PDF. The guide is in Turkish."
+      ]
+    },
     {
       "version": "1.1.18",
       "tr": [
@@ -116,21 +125,6 @@
       "en": [
         "What is new is shown as a clear list: in the update window and once after each update.",
         "The program version is shown on the home screen; click it to see the notes and to check for updates."
-      ]
-    },
-    {
-      "version": "1.1.7",
-      "tr": [
-        "Gaz analizörü: çıkış kalibrasyonu menü seçeneği oldu ve adım adım ilerliyor; kaydedince çıkış ölçüme döner.",
-        "Gaz analizörü: sensörün ölçüm sınırı, çözünürlüğü, ortalama ve en düşük / en yüksek ölçüm gösterilir.",
-        "Geri alma düğmesi sabit bir simge; tıklayınca yapılan değişiklikler açılır.",
-        "Ana ekranda modül adı \"Kalibrasyon\"."
-      ],
-      "en": [
-        "Gas analyzer: output calibration is a menu item with a step-by-step flow; after saving, the output returns to measurement.",
-        "Gas analyzer: sensor measuring limit, resolution, average and lowest / highest reading are shown.",
-        "The undo button is a fixed icon; click it to see the changes.",
-        "The module on the home screen is named \"Calibration\"."
       ]
     }
   ]
